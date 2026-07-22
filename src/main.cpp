@@ -39,14 +39,14 @@
 
 #include "ca_pem.h"
 
-#define INKAY_VERSION "v3.0.0"
+#define INKAY_VERSION "v3.0.0-alpha1"
 
 /**
     Mandatory plugin information.
     If not set correctly, the loader will refuse to use the plugin.
 **/
-WUMS_MODULE_EXPORT_NAME("inkay");
-WUMS_MODULE_DESCRIPTION("Pretendo Network Patcher");
+WUMS_MODULE_EXPORT_NAME("inkay-splatfest-test");
+WUMS_MODULE_DESCRIPTION("Pretendo Network Splatfest Test Patcher");
 WUMS_MODULE_VERSION(INKAY_VERSION);
 WUMS_MODULE_AUTHOR("Pretendo contributors");
 WUMS_MODULE_LICENSE("GPLv3");
